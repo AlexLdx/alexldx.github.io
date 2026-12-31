@@ -2,62 +2,68 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alexandre Lourdeaux | Home</title>
   <meta name="description" content="Personal webpage of Alexandre Lourdeaux, postdoctoral researcher in mathematics. Works on linear algebraic groups and cohomological invariants.">
-  <meta name="google-site-verification" content="n_ffgp6FMnf7f8cflKqn4LLiKc-34kzsfNrr5ytWk10" />
-  <link rel="canonical" href="https://alexldx.github.io/" />
+  <meta name="google-site-verification" content="n_ffgp6FMnf7f8cflKqn4LLiKc-34kzsfNrr5ytWk10">
+  <link rel="canonical" href="https://alexldx.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Alexandre Lourdeaux | Home">
+  <meta property="og:description" content="Personal webpage of Alexandre Lourdeaux, postdoctoral researcher in mathematics. Works on linear algebraic groups and cohomological invariants.">
+  <meta property="og:image" content="https://alexldx.github.io/shenzhen-hero.jpg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <header class="banner">
-    <div class="banner-image">
-      <img src="shenzhen1.png" alt="Vue panoramique de Shenzhen">
-    </div>
-    <div class="banner-overlay">
-      <nav class="navbar-overlay">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="hero">
+    <img class="hero-photo" src="shenzhen-hero.jpg" width="1778" height="914" alt="Shenzhen skyline at dusk, above a bank of bougainvillea">
+    <div class="wrap bar">
+      <nav aria-label="Main">
         <ul>
-          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="research.html">Research</a></li>
           <li><a href="teaching.html">Teaching</a></li>
           <li><a href="notes.html">Notes</a></li>
         </ul>
       </nav>
-      <div class="banner-text">
-        <h1>Alexandre Lourdeaux</h1>
-        <p>Postdoctoral Fellow at SUSTech</p>
-      </div>
+    </div>
+    <div class="wrap hero-title">
+      <h1>Alexandre Lourdeaux</h1>
+      <p class="lead">Postdoctoral Fellow at SUSTech</p>
     </div>
   </header>
 
-  <section class="intro">
-    <div class="container intro-flex">
-      <div class="photo-profil">
-        <img src="portrait.jpg" alt="Alexandre Lourdeaux">
+  <main id="content">
+    <section class="wrap profile">
+      <img class="portrait" src="portrait-web.jpg" width="720" height="850" alt="Portrait of Alexandre Lourdeaux">
+      <div class="about">
+        <h2>About me</h2>
+        <p>I am currently a postdoctoral fellow at the <a href="https://icm.sustech.edu.cn/en/">International Center for Mathematics of SUSTech</a> (Shenzhen, China).</p>
+        <p>My research interests are <strong>linear algebraic groups</strong> and their <strong>Galois cohomology</strong>, specifically through the subject of <strong>cohomological invariants</strong>.</p>
+        <p>I completed my PhD at <a href="https://math.univ-lyon1.fr/icj/">University Lyon 1 (Institut Camille Jordan)</a> under the supervision of <a href="http://math.univ-lyon1.fr/homes-www/gille/">Philippe Gille</a>.</p>
+        <p class="contact"><a class="button" href="CV.pdf">Download CV (PDF)</a> <span>alexandre.lourdeaux [at] outlook.com</span></p>
+        <!-- Add your profiles here, then remove the comment marks:
+        <p class="profiles">
+          <a href="https://orcid.org/YOUR-ID">ORCID</a>
+          <a href="https://scholar.google.com/citations?user=YOUR-ID">Google Scholar</a>
+          <a href="https://zbmath.org/authors/YOUR-ID">zbMATH</a>
+        </p> -->
       </div>
-      <div class="intro-texte">
-        <h2>About Me</h2>
-        <p>
-          I am currently a postdoctoral fellow at the <a href="https://icm.sustech.edu.cn/en/" target="_blank">International Center for Mathematics of SUSTech</a> (Shenzhen, China).
-        </p>
-        <p>
-          My research interests are <strong>Linear Algebraic Groups</strong> and their <strong>Galois Cohomology</strong>, specifically through the subject of <strong>Cohomological Invariants</strong>.
-        </p>
-        <p>
-          I completed my PhD at <a href="https://math.univ-lyon1.fr/icj/" target="_blank">University Lyon 1 (Institut Camille Jordan)</a> under the supervision of <a href="http://math.univ-lyon1.fr/homes-www/gille/" target="_blank">Philippe Gille</a>.
-        </p>
-        <p class="email">
-          <strong>Email:</strong> <span style="color: #D4AE16;">alexandre.lourdeaux [at] outlook.com</span>
-        </p>
-        <a href="CV.pdf" class="btn-cv" target="_blank">Download CV (PDF)</a> 
+    </section>
 
-        
-      </div>
-    </div>
-  </section>
+    <section class="wrap recent">
+      <h2>Recent preprints</h2>
+      <ul>
+        <li><a href="https://arxiv.org/abs/2610.38831">Representations and <i>n</i>-universality of hermitian lattices over local and number fields</a><span>with Yong Hu, 2026</span></li>
+        <li><a href="https://arxiv.org/abs/2604.05148">On a conjecture I for unirational groups over imperfect fields</a><span>with Anis Zidani, 2026</span></li>
+        <li><a href="https://arxiv.org/abs/2604.00581">Cohomological invariants of hermitian forms that detect hyperbolicity</a><span>with Yong Hu, 2026</span></li>
+      </ul>
+      <p><a href="research.html">All publications and preprints</a></p>
+    </section>
+  </main>
 
+  <footer class="wrap foot">
+    <p>Alexandre Lourdeaux, International Center for Mathematics, SUSTech, Shenzhen</p>
+  </footer>
 </body>
 </html>
-
-
